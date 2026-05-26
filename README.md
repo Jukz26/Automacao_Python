@@ -1,0 +1,1 @@
+Projeto em Python que utiliza as bibliotecas Selenium e WebDriver Manager para realizar automações web. Neste exemplo, a automação faz a busca de um versículo bíblico em um site de Bíblia online, simulando interações realizadas por um usuário no navegador.
